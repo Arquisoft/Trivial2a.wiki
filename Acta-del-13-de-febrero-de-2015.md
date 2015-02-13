@@ -3,7 +3,8 @@
 ## Asistentes
 Todos
 
-## Autor: [José Antonio Montero Hernández](https://github.com/JoAnMontero)
+## Autor:
+[José Antonio Montero Hernández](https://github.com/JoAnMontero)
 
 ## Descripción
 Se inicia el trabajo en equipo.
