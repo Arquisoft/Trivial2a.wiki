@@ -3,7 +3,7 @@
 ## Asistentes
 Todos
 
-## Autor:
+## Autor
 [José Antonio Montero Hernández](https://github.com/JoAnMontero)
 
 ## Descripción
