@@ -10,5 +10,5 @@ Todos menos María Piris
 Segunda reunión del equipo. Se ponen ideas en común y se resuelven dudas sobre el manejo de GitHub
 
 ## Acuerdos tomados
-##########Realización del parser a mano
-##########Limpieza del directorio raíz
+1. Realización del parser a mano
+2. Limpieza del directorio raíz
