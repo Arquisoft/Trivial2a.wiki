@@ -7,7 +7,7 @@ Todos menos Jhonny Sánchez
 [Samanta Baragaño González](https://github.com/SamantaB)
 
 ## Descripción
-Tercera reunión del equipo. Se revisan todas las vistas de la aplicación. Comentados algunos escenarios de calidad.
+Tercera reunión del equipo. Se revisan todas las vistas de la aplicación. Comentados algunos escenarios de calidad que quedaban sin hacer.
 
 ## Acuerdos tomados
 1. Cambiar algunos detalles en las vistas.
