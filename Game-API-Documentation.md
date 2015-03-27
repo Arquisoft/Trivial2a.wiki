@@ -1,17 +1,17 @@
 #API methods
-Game configuration methods:
+###Game configuration methods:
 * getBoardOptions() : List<BoardOption>
 * selectBoardOption(BoardOption) : Board
 * getUserList() : List<User>
 * setPlayer(User, Colour)
 
-Game instance methods:
+###Game instance methods:
 * rollDice() : int
 * getMoves() : List<Integer>
 
 
 
-Game stats methods:
+###Game stats methods:
 
 
 
