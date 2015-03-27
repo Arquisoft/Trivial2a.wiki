@@ -16,5 +16,5 @@
 
 
 #API model classes
-BoardOption
+BoardOption<br/>
 Board
