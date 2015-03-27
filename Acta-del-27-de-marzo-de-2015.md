@@ -1,7 +1,7 @@
 # Acta del 27 de marzo de 2015
 
 ## Asistentes
-Todos excepto Jhonny Sánchez
+Todos excepto Jhonny Sánchez (notificó el abandono del trabajo en grupo)
 
 ## Autor
 [María Piris García](https://github.com/mariapiris)
