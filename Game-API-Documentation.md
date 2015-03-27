@@ -1,5 +1,4 @@
 #API methods
-
 Game configuration methods:
 * getBoardOptions() : List<BoardOption>
 * selectBoardOption(BoardOption) : Board
@@ -11,7 +10,9 @@ Game instance methods:
 * getMoves() : List<Integer>
 
 
+
 Game stats methods:
+
 
 
 #API model classes
