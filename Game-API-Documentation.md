@@ -1,9 +1,9 @@
 #API methods
 Game configuration methods:
 * getBoardOptions() : List<BoardOption>
-* selectBoardOption(BoardOption) : Board
+* selectBoardOption(BoardOption)
 * getUserList() : List<User>
-* createUser(User) 
+* createUser(User): boolean
 * startGame(List<Player>) : Player
 
 Gameplay methods:
