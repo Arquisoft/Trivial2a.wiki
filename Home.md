@@ -1,4 +1,5 @@
 # Wiki de Trivial 2a
+*[Cómo importar un projecto](https://github.com/Arquisoft/Trivial2a/wiki/Project-import---How-to)
 
 ## Lista de actas
 * [Acta del 13 de febrero 2015](https://github.com/Arquisoft/Trivial2a/wiki/Acta-del-13-de-febrero-de-2015)
