@@ -1,5 +1,5 @@
 # Wiki de Trivial 2a
-* [Cómo importar un projecto](https://github.com/Arquisoft/Trivial2a/wiki/Project-import---How-to)
+* [Cómo importar un projecto](https://github.com/Arquisoft/Trivial2a/wiki/How-to---Import-a-Maven-project)
 * [Cómo trabajar con branches](https://github.com/Arquisoft/Trivial2a/wiki/How-to---Work-with-branches)
 * [Documentación de la API](https://github.com/Arquisoft/Trivial2a/wiki/Game-API-Documentation)
 
