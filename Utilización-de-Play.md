@@ -9,6 +9,6 @@ Pasos para que funcione Play:
 
 __________________________________________________________________________________________________________________
 6. Notas adicionales:
-7. Ayuda: activator -help
-8. Crear un proyecto Eclipse: activator eclipse
-9. Probar los Test: activator test        (También se puede utilizar maven)
+* Ayuda: activator -help
+** Crear un proyecto Eclipse: activator eclipse
+*** Probar los Test: activator test        (También se puede utilizar maven)
