@@ -7,7 +7,7 @@ Pasos para que funcione Play:
 5. Para ejecutar la aplicacion se utiliza: "activator ~run" y se desplegará la aplicación. Solo tenemos que ir a: http://localhost:9000/ y podremos ver lo que tenemos en nuestra aplicación.
 
 
-
+__________________________________________________________________________________________________________________
 6. Notas adicionales:
 7. Ayuda: activator -help
 8. Crear un proyecto Eclipse: activator eclipse
