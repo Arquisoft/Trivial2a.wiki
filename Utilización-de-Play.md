@@ -1,4 +1,4 @@
-Pasos para que funcione Play:
+### Pasos para que funcione Play:
 
 1. Entrar en: https://www.playframework.com/download
 2. Descargar Activator (Botón verde que pone "Download Play 2.3.8 including Activator 1.3.2" _en el momento del commit_)
