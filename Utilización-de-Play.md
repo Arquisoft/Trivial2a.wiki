@@ -8,7 +8,7 @@ Pasos para que funcione Play:
 
 
 __________________________________________________________________________________________________________________
-# Ayuda
+### Ayuda
 * Ayuda: `activator -help`
 * Crear un proyecto Eclipse: `activator eclipse`
 * Probar los Test: `activator test`        (También se puede utilizar maven)
