@@ -2,6 +2,7 @@
 
 ## Asistentes
 Todos excepto Jhonny Sánchez (notificó el abandono del trabajo en grupo)
+e Ivana Fraile Muñiz
 
 ## Autor
 [María Piris García](https://github.com/mariapiris)
