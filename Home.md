@@ -3,6 +3,7 @@
 * [Cómo trabajar con branches](https://github.com/Arquisoft/Trivial2a/wiki/How-to---Work-with-branches)
 * [Cómo trabajar con Play](https://github.com/Arquisoft/Trivial2a/wiki/Utilizaci%C3%B3n-de-Play)
 * [Documentación de la API](https://github.com/Arquisoft/Trivial2a/wiki/Game-API-Documentation)
+* [Documentación de la API](https://github.com/Arquisoft/Trivial2a/wiki/Presentaci%C3%B3n)
 
 ## Lista de actas
 * [Acta del 13 de febrero 2015](https://github.com/Arquisoft/Trivial2a/wiki/Acta-del-13-de-febrero-de-2015)
